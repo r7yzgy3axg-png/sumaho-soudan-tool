@@ -1,0 +1,3 @@
+:root{color-scheme:light dark;--bg:light-dark(#FFFDF7,#0E1630);--ink:light-dark(#12224A,#EEF1FA)}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 "Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif;margin:0;padding:40px max(5vw,16px)}
+main{max-width:720px;margin:0 auto}h1{font-size:30px;line-height:1.25}h2{font-size:20px;margin-top:2em}a{color:inherit}
